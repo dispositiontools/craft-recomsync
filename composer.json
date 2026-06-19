@@ -1,0 +1,51 @@
+{
+    "name": "dispositiontools/craft-recomsync",
+    "description": "Connects with Recombee",
+    "type": "craft-plugin",
+    "version" : "0.0.1",
+    "license": "proprietary",
+    "support": {
+        "email": "support@disposition.tools",
+        "issues": "https://github.com/dispositiontools/craft-recomsync/issues?state=open",
+        "source": "https://github.com/dispositiontools/craft-recomsync",
+        "docs": "https://github.com/dispositiontools/craft-recomsync",
+        "rss": "https://github.com/dispositiontools/craft-recomsync/releases.atom"
+    },
+    "require": {
+        "php": ">=8.0.2",
+        "craftcms/cms": "^4.14.0",
+        "recombee/php-api-client": "^5.0.0"
+    },
+    "require-dev": {
+        "craftcms/ecs": "dev-main",
+        "craftcms/phpstan": "dev-main"
+    },
+    "autoload": {
+        "psr-4": {
+            "dispositiontools\\recomsync\\": "src/"
+        }
+    },
+    "extra": {
+        "handle": "recomsync",
+        "name": "RecomSync",
+        "developer": "Disposition Tools",
+        "documentationUrl": "https://github.com/dispositiontools/craft-recomsync",
+        "class": "dispositiontools\\recomsync\\RecomSync"
+    },
+    "scripts": {
+        "check-cs": "ecs check --ansi",
+        "fix-cs": "ecs check --ansi --fix",
+        "phpstan": "phpstan --memory-limit=1G"
+    },
+    "config": {
+        "sort-packages": true,
+        "platform": {
+            "php": "8.0.2"
+        },
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true,
+            "craftcms/plugin-installer": true
+        }
+    }
+}
+

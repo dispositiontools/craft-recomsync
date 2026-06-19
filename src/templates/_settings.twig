@@ -1,0 +1,46 @@
+{# @var plugin \dispositiontools\recomsync\RecomSync #}
+{# @var settings \dispositiontools\recomsync\models\Settings #}
+
+{% import '_includes/forms.twig' as forms %}
+
+{# ... #}
+
+        <div id="recomsyncapidetails-DatabaseID" class="nested-fields ">
+            {{ forms.autosuggestField({
+                label: "Recombee Database Id",
+                instructions: ' ',
+                id: 'DatabaseID',
+                class: 'ltr',
+                suggestEnvVars: true,
+                suggestAliases: true,
+                name: 'DatabaseID',
+                value: settings.DatabaseID,
+                errors: settings.getErrors('DatabaseID')
+            }) }}
+        </div>
+        <div id="recomsyncapidetails-PrivateToken" class="nested-fields ">
+            {{ forms.autosuggestField({
+                label: "Recombee Private Token",
+                instructions: ' ',
+                id: 'PrivateToken',
+                class: 'ltr',
+                suggestEnvVars: true,
+                suggestAliases: true,
+                name: 'PrivateToken',
+                value: settings.PrivateToken,
+                errors: settings.getErrors('PrivateToken')
+            }) }}
+        </div>
+        <div id="recomsyncapidetails-PublicToken" class="nested-fields ">
+            {{ forms.autosuggestField({
+                label: "Recombee Public Token",
+                instructions: ' ',
+                id: 'PublicToken',
+                class: 'ltr',
+                suggestEnvVars: true,
+                suggestAliases: true,
+                name: 'PublicToken',
+                value: settings.PublicToken,
+                errors: settings.getErrors('PublicToken')
+            }) }}
+        </div>
